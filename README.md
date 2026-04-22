@@ -1,9 +1,6 @@
-# 🧠 Linguagem C — Guia Prático
+#  Linguagem C — Guia Prático
 
-![C](https://img.shields.io/badge/Linguagem-C-blue)
-![Status](https://img.shields.io/badge/Status-Em%20Estudo-yellow)
-![Nível](https://img.shields.io/badge/Nível-Iniciante%20a%20Intermediário-green)
-![Compilador](https://img.shields.io/badge/Compilador-GCC-red)
+
 
 > Um guia introdutório à linguagem C, abordando conceitos fundamentais, diferenças com Arduino e exemplos práticos.
 
@@ -234,14 +231,4 @@ int main() {
 
 ---
 
-## 📚 Conclusão
 
-A linguagem C é poderosa e essencial para quem quer:
-
-- Entender como o computador funciona internamente  
-- Trabalhar com sistemas embarcados  
-- Ter controle total sobre memória e desempenho  
-
-💡 **Dica:** Dominar C facilita aprender várias outras linguagens como C++, Java e até Python (em nível conceitual).
-
----
