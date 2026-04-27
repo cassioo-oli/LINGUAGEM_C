@@ -1,8 +1,11 @@
-#  Linguagem C — Guia Prático
+# 🧠 Linguagem C — Guia Prático
 
+![C](https://img.shields.io/badge/Linguagem-C-blue)
+![Status](https://img.shields.io/badge/Status-Em%20Estudo-yellow)
+![Nível](https://img.shields.io/badge/Nível-Iniciante%20a%20Intermediário-green)
+![Compilador](https://img.shields.io/badge/Compilador-GCC-red)
 
-
-> Um guia introdutório à linguagem C, abordando conceitos fundamentais, diferenças com Arduino e exemplos práticos.
+> Um guia introdutório à linguagem C, abordando conceitos fundamentais, estruturas de controle e exemplos práticos.
 
 ---
 
@@ -13,6 +16,7 @@
 - [🚀 Primeiro Programa](#-primeiro-programa)
 - [🧑‍💻 Entrada de Dados](#-entrada-de-dados)
 - [🔀 Estrutura de Decisão (switch)](#-estrutura-de-decisão-switch)
+- [🔁 Estruturas de Repetição](#-estruturas-de-repetição)
 - [🧠 Conceitos Importantes](#-conceitos-importantes)
 - [⚙️ Compilação e Execução](#️-compilação-e-execução)
 - [📦 Exemplo Avançado](#-exemplo-avançado)
@@ -55,13 +59,6 @@ int main() {
     return 0;
 }
 ```
-
-### 🔍 Explicação
-
-- `stdio.h` → Biblioteca de entrada/saída  
-- `main()` → Ponto de entrada  
-- `printf()` → Exibe texto  
-- `return 0` → Execução bem-sucedida  
 
 ---
 
@@ -122,6 +119,91 @@ int main() {
 
 ---
 
+## 🔁 Estruturas de Repetição
+
+As estruturas de repetição permitem que o computador execute tarefas automaticamente, sem repetir código manualmente.
+
+---
+
+### 🔹 WHILE
+
+A palavra `while` significa **"enquanto"**.  
+Ele executa um bloco de código **enquanto a condição for verdadeira**.
+
+> Enquanto for verdadeiro → executa  
+> Quando for falso → para  
+
+#### 📌 Exemplo
+
+```c
+#include <stdio.h>
+
+int main() {
+    int i = 1;
+
+    while(i <= 5) {
+        printf("%d\n", i);
+        i++;
+    }
+
+    return 0;
+}
+```
+
+---
+
+#### 📌 Soma de números
+
+```c
+#include <stdio.h>
+
+int main() {
+    int i = 1, soma = 0;
+
+    while(i <= 10) {
+        soma = soma + i;
+        i++;
+    }
+
+    printf("Soma = %d\n", soma);
+    return 0;
+}
+```
+
+---
+
+### 🔹 FOR
+
+O `for` é usado quando sabemos **quantas vezes o código vai se repetir**.
+
+Ele organiza:
+- início  
+- condição  
+- incremento  
+
+👉 Tudo em uma única linha.
+
+> Use `for` → quando sabe o número de repetições  
+> Use `while` → quando depende de uma condição  
+
+---
+
+#### 📌 Exemplo: Tabuada do 7
+
+```c
+#include <stdio.h>
+
+int main() {
+    for(int i = 1; i <= 10; i++) {
+        printf("7 x %d = %d\n", i, 7 * i);
+    }
+
+    return 0;
+}
+```
+
+---
+
 ## 🧠 Conceitos Importantes
 
 ### 🔹 Ponteiros
@@ -134,8 +216,8 @@ int main() {
     int *p = &x;
 
     printf("Valor de x: %d\n", x);
-    printf("Endereço de x: %p\n", p);
-    printf("Valor apontado por p: %d\n", *p);
+    printf("Endereço: %p\n", p);
+    printf("Valor apontado: %d\n", *p);
 
     return 0;
 }
@@ -149,7 +231,7 @@ int main() {
 #include <stdio.h>
 
 int main() {
-    int numeros[5] = {1, 2, 3, 4, 5};
+    int numeros[5] = {1,2,3,4,5};
 
     for(int i = 0; i < 5; i++) {
         printf("%d\n", numeros[i]);
@@ -171,9 +253,7 @@ int soma(int a, int b) {
 }
 
 int main() {
-    int resultado = soma(5, 3);
-    printf("Resultado: %d\n", resultado);
-
+    printf("%d\n", soma(5,3));
     return 0;
 }
 ```
@@ -181,8 +261,6 @@ int main() {
 ---
 
 ## ⚙️ Compilação e Execução
-
-### 🛠️ Usando GCC
 
 ```bash
 gcc programa.c -o programa
@@ -193,8 +271,6 @@ gcc programa.c -o programa
 
 ## 📦 Exemplo Avançado
 
-### 🔸 Calculadora Simples
-
 ```c
 #include <stdio.h>
 
@@ -202,33 +278,19 @@ int main() {
     float a, b;
     char op;
 
-    printf("Digite: número operador número (ex: 5 + 3): ");
     scanf("%f %c %f", &a, &op, &b);
 
     switch(op) {
-        case '+':
-            printf("Resultado: %.2f\n", a + b);
-            break;
-        case '-':
-            printf("Resultado: %.2f\n", a - b);
-            break;
-        case '*':
-            printf("Resultado: %.2f\n", a * b);
-            break;
+        case '+': printf("%.2f\n", a + b); break;
+        case '-': printf("%.2f\n", a - b); break;
+        case '*': printf("%.2f\n", a * b); break;
         case '/':
             if(b != 0)
-                printf("Resultado: %.2f\n", a / b);
+                printf("%.2f\n", a / b);
             else
-                printf("Erro: divisão por zero\n");
+                printf("Erro\n");
             break;
-        default:
-            printf("Operador inválido\n");
     }
 
     return 0;
 }
-```
-
----
-
-
