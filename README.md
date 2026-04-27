@@ -1,13 +1,5 @@
-# 🧠 Linguagem C — Guia Prático
+Linguagem C — Guia Prático
 
-![C](https://img.shields.io/badge/Linguagem-C-blue)
-![Status](https://img.shields.io/badge/Status-Em%20Estudo-yellow)
-![Nível](https://img.shields.io/badge/Nível-Iniciante%20a%20Intermediário-green)
-![Compilador](https://img.shields.io/badge/Compilador-GCC-red)
-
-> Um guia introdutório à linguagem C, abordando conceitos fundamentais, estruturas de controle e exemplos práticos.
-
----
 
 ## 📑 Sumário
 
